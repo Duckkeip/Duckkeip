@@ -32,6 +32,16 @@
 
 ---
 
+## 🌐 Languages & Certifications
+
+- **English:** IELTS Academic **6.5 Overall** (L: 6.5 / R: 6.5 / W: 6.5 / S: 6.5 — **CEFR B2**, 2026)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/IELTS%20Academic-6.5%20(B2)-00eaff?style=for-the-badge&logo=cambridge&logoColor=000000" alt="IELTS Academic 6.5" />
+</p>
+
+---
+
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -66,7 +76,7 @@
 
 ---
 
-## 🎯 Goals for 2025
+## 🎯 Goals for 2026
 
 - Build 2–3 real-world projects to sharpen fullstack skills  
 - Contribute to open-source projects  
