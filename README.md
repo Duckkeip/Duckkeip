@@ -24,10 +24,11 @@
 
 | Category | Technologies |
 |----------|---------------------------|
-| Languages | Python |
-| Frontend | CSS3, SASS, React |
-| Backend | Django |
-| Database & Cloud | PostgreSQL, Supabase |
+| Languages | Python, C++, C# |
+| Frontend | CSS3, SASS, ReactJS, HTML|
+| Backend | NodeJS, JavaScript, |
+| Framework | .NET |
+| Database & Cloud | Mongodb, FireBase |
 | Tools & Design | Figma, Postman |
 
 ---
